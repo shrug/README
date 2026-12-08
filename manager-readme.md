@@ -7,19 +7,13 @@ My name is Rob Braden (pronouns he/him) and I am an engineering leader. I live i
 
 Most of my career has been with operations or ops-adjacent teams. I have a strong affinity for DevOps and SRE practices and philosophies: consistency, standards, reproducibility, automation and toil reduction. I care about ensuring that teams follow good practices that help facilitate the work without adding unnecessary friction. We are focused on delivering good results for our customers. Our work should be rooted in a solid understanding of the problems that we are solving and well-defined desired outcomes.
 
-## Right Now
-
-As of December 2026, I'm an engineering manager at Fly.io, responsible for three teams: Machines, Network and Infrastructure. The teams are geographically distributed.
-
-For my first month or so, I'll mostly be listening: 1:1s with everyone, reading Discourse, the team charters and past incidents. I want to understand how things work and why before I change anything.
-
 ## Meetings
 
 ### 1:1's
 I will have regular dedicated meetings with engineers that report to me; a 1:1. Meetings may need to be moved during the week, but the idea is to have some dedicated time to talk where ideas or concerns can be discussed. Each individual owns the agenda and objective of the meeting: the 1:1 can be used as a status update, though I prefer to talk about things that are on top-of-mind, such as solving problems or personal life. You do not need to wait for a scheduled 1:1 to talk about anything at all, feel free to reach out or schedule something as needed. These sessions are generally confidential: the things that we discuss will remain between us, unless I get your permission to share something first. The only exception to this would be a situation where I have a legal responsibility to escalate.
 
 ### Meeting Notes
-I use Granola, an AI notetaker, in meetings, including 1:1s. The notes are private to me. I won't share anything from a 1:1 without your permission. If you'd rather I not record, just ask and I'll stop, no questions asked.
+I use Granola, an AI notetaker, in meetings, including 1:1s. The notes are stored in Granola and private to me. I won't share anything from a 1:1 without your permission. If you'd rather I not record, just ask and I'll stop, no questions asked.
 
 ### General Working Hours
 My "working hours" are the times that I'm typically at my desk, available for meetings. It doesn't mean that I'll immediately see an email or a Slack message, but it increases the chances that I will. While you can reach out outside of those hours, please do not expect replies until the following day (barring emergencies). In an emergency I am always available 24/7 via phone or pager; see [How To Reach Me](#how-to-reach-me).
@@ -28,10 +22,10 @@ My "working hours" are the times that I'm typically at my desk, available for me
 
 _08:00 - 17:30 US Pacific time_
 
-- Standard time (PST, UTC-8, early November to mid-March): _16:00 UTC - 01:30 UTC_
-- Daylight time (PDT, UTC-7, mid-March to early November): _15:00 UTC - 00:30 UTC_
+- Standard time (PST, UTC-8, roughly November to March): _16:00 UTC - 01:30 UTC_
+- Daylight time (PDT, UTC-7, roughly March to November): _15:00 UTC - 00:30 UTC_
 
-With teammates spread across many time zones, those hours won't always work. I'll move my day earlier or later as needed to overlap with people there.
+With teammates spread across many time zones, those hours won't always work. I'll move my day earlier or later as needed to overlap with the people I'm working with.
 
 ### General Availability
 I try to be as open with my schedule as possible. My (virtual) door is always open. You do not need to ask me if you can schedule a meeting directly; simply schedule it and I'll accept if I can attend.
